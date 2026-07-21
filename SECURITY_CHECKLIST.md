@@ -16,8 +16,8 @@ Use this before pushing to GitHub, especially before making the repo public.
 ## Automatic scan summary
 
 - Risk level: HIGH
-- Input file: Tools_Mapping_JKS_UI_fix (1).html
-- Input size: 800.6 KB
+- Input file: Tools_Mapping_JKS_V_3_35_29.html
+- Input size: 833.0 KB
 - fetch(): 0
 - XMLHttpRequest: 0
 - axios: 0

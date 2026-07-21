@@ -1,8 +1,8 @@
 {
-  "inputFile": "Tools_Mapping_JKS_UI_fix (1).html",
-  "inputBytes": 819780,
-  "inputSize": "800.6 KB",
-  "generatedAt": "2026-07-21T08:03:27.397Z",
+  "inputFile": "Tools_Mapping_JKS_V_3_35_29.html",
+  "inputBytes": 853000,
+  "inputSize": "833.0 KB",
+  "generatedAt": "2026-07-21T10:38:38.187Z",
   "riskLevel": "high",
   "score": 7,
   "hits": {
@@ -85,7 +85,7 @@
     "http://schemas.openxmlformats.org/officeDocument/2006/relationships/image"
   ],
   "hasLikelyEmbeddedData": true,
-  "project": "tools-mapping-jks-ui-fix-1",
+  "project": "tools-mapping-jks-v-3-35-29",
   "visibility": "private",
   "notes": ""
 }
